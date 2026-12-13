@@ -31,3 +31,23 @@ DejaVu Sans installées dans `/usr/share/fonts/truetype/dejavu/`.
 Godot 4.8, distincte des six schémas pédagogiques. Elle n'est pas produite par
 `generer_illustrations.py`. Le [guide des tests](../../tests/README.md) explique
 comment obtenir de nouvelles captures.
+
+## Journal de développement
+
+Les captures historiques du [journal](../journal-developpement.md) sont rangées
+par version dans `journal/version-1/`, puis dans un nouveau dossier pour chaque
+prochaine version. Elles sont distinctes des schémas et de la capture générale
+du README.
+
+L'outil `tools/capture_devlog.gd` photographie cinq états réels du prototype et
+contrôle les populations des tours 0, 1 et 4. Il nécessite Godot 4.8 et une session
+graphique. Depuis la racine du dépôt, pour un **nouveau dossier de sortie** :
+
+```bash
+godot --path . --script tools/capture_devlog.gd -- --output-dir=res://docs/images/journal/nouvelle-prise
+```
+
+Le script refuse d'écraser les captures existantes. Pour reproduire une entrée
+ancienne, utiliser le code de sa référence Git et un nouveau dossier de sortie ;
+ne pas remplacer les captures d'une ancienne version par celles du code courant.
+La génération des PNG du journal ne nécessite ni Python ni Pillow.

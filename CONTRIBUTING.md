@@ -50,6 +50,11 @@ Suivre [AGENTS.md](AGENTS.md) : GDScript typé, séparation du domaine et de
 l'affichage, aléatoire contrôlé et copies indépendantes des génomes descendants.
 Documenter les nouvelles décisions structurantes dans un ADR.
 
+Pour une nouvelle version visible, compléter le
+[journal de développement](docs/journal-developpement.md) avec les changements,
+la référence Git et des captures rangées dans un nouveau dossier par version.
+Conserver les anciennes entrées et leurs images pour montrer l'évolution.
+
 Les contributions au projet sont destinées à être distribuées sous la
 [licence MIT](LICENSE). Pour un apport tiers, vérifier sa licence et ajouter
 son attribution dans [CREDITS.md](CREDITS.md) ; ne pas lui attribuer automatiquement

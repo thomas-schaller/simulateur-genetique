@@ -59,6 +59,7 @@ Pour proposer une correction ou une évolution, lire [CONTRIBUTING.md](CONTRIBUT
 
 ## Documentation
 
+- [Journal de développement : versions, écrans et fonctionnalités](docs/journal-developpement.md)
 - [Vision du projet](docs/vision.md)
 - [Spécifications fonctionnelles](docs/specifications.md)
 - [Spécifications techniques acceptées](docs/specifications-techniques.md)
