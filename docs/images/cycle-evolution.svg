@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+<title id="title">Une évolution guidée par l&#x27;utilisateur</title>
+<desc id="desc">La sélection favorise des formes ; croisement et mutations produisent les descendants.</desc>
+<rect width="1200" height="540" fill="#f4f7fb"/>
+<text x="40" y="52" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700" fill="#19324a">Une évolution guidée par l&#x27;utilisateur</text>
+<text x="40" y="89" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#53677b">La sélection favorise des formes ; croisement et mutations produisent les descendants.</text>
+<rect x="40" y="135" width="350" height="125" rx="14" fill="white" stroke="#d7e1eb" stroke-width="2"/>
+<text x="60" y="176" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#18837e">1. Population</text>
+<text x="60" y="224" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">Observer les différences</text>
+<rect x="425" y="135" width="350" height="125" rx="14" fill="white" stroke="#d7e1eb" stroke-width="2"/>
+<text x="445" y="177" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#18837e">2. Sélection</text>
+<text x="445" y="223" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">Choisir les parents</text>
+<rect x="810" y="135" width="350" height="125" rx="14" fill="white" stroke="#d7e1eb" stroke-width="2"/>
+<text x="830" y="176" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#18837e">3. Croisement</text>
+<text x="830" y="224" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">Combiner leurs génomes</text>
+<line x1="395" y1="198" x2="420" y2="198" stroke="#53677b" stroke-width="3"/>
+<line x1="420" y1="198" x2="409.4690092573155" y2="203.75310646325045" stroke="#53677b" stroke-width="3"/>
+<line x1="420" y1="198" x2="409.4690092573155" y2="192.24689353674955" stroke="#53677b" stroke-width="3"/>
+<line x1="780" y1="198" x2="805" y2="198" stroke="#53677b" stroke-width="3"/>
+<line x1="805" y1="198" x2="794.4690092573155" y2="203.75310646325045" stroke="#53677b" stroke-width="3"/>
+<line x1="805" y1="198" x2="794.4690092573155" y2="192.24689353674955" stroke="#53677b" stroke-width="3"/>
+<line x1="985" y1="270" x2="985" y2="325" stroke="#53677b" stroke-width="3"/>
+<line x1="985" y1="325" x2="979.2468935367496" y2="314.4690092573155" stroke="#53677b" stroke-width="3"/>
+<line x1="985" y1="325" x2="990.7531064632504" y2="314.4690092573155" stroke="#53677b" stroke-width="3"/>
+<rect x="810" y="335" width="350" height="125" rx="14" fill="white" stroke="#d7e1eb" stroke-width="2"/>
+<text x="830" y="376" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700" fill="#7952ad">4. Mutations</text>
+<text x="830" y="423" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">Introduire des variations</text>
+<line x1="805" y1="398" x2="780" y2="398" stroke="#53677b" stroke-width="3"/>
+<line x1="780" y1="398" x2="790.5309907426845" y2="392.24689353674955" stroke="#53677b" stroke-width="3"/>
+<line x1="780" y1="398" x2="790.5309907426845" y2="403.75310646325045" stroke="#53677b" stroke-width="3"/>
+<rect x="425" y="335" width="350" height="125" rx="14" fill="white" stroke="#d7e1eb" stroke-width="2"/>
+<text x="445" y="376" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#18837e">5. Génération suivante</text>
+<text x="445" y="423" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">Afficher les descendants</text>
+<line x1="420" y1="398" x2="215" y2="398" stroke="#53677b" stroke-width="3"/>
+<line x1="215" y1="398" x2="225.53099074268448" y2="392.24689353674955" stroke="#53677b" stroke-width="3"/>
+<line x1="215" y1="398" x2="225.53099074268448" y2="403.75310646325045" stroke="#53677b" stroke-width="3"/>
+<line x1="215" y1="398" x2="215" y2="270" stroke="#53677b" stroke-width="3"/>
+<line x1="215" y1="270" x2="220.75310646325045" y2="280.5309907426845" stroke="#53677b" stroke-width="3"/>
+<line x1="215" y1="270" x2="209.24689353674955" y2="280.5309907426845" stroke="#53677b" stroke-width="3"/>
+<text x="40" y="510" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">Cycle proposé ; la taille de population et le remplacement des parents restent à préciser.</text>
+</svg>

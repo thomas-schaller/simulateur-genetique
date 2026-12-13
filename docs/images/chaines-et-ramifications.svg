@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
+<title id="title">D&#x27;une chenille à un corps ramifié</title>
+<desc id="desc">Une structure arborescente est une piste d&#x27;encodage ; le format reste à décider.</desc>
+<rect width="1200" height="470" fill="#f4f7fb"/>
+<text x="40" y="52" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700" fill="#19324a">D&#x27;une chenille à un corps ramifié</text>
+<text x="40" y="89" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#53677b">Une structure arborescente est une piste d&#x27;encodage ; le format reste à décider.</text>
+<rect x="40" y="130" width="540" height="270" rx="14" fill="white" stroke="#d7e1eb" stroke-width="2"/>
+<text x="64" y="169" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#18837e">UNE CHAÎNE</text>
+<rect x="620" y="130" width="540" height="270" rx="14" fill="white" stroke="#d7e1eb" stroke-width="2"/>
+<text x="644" y="166" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#18837e">DES RAMIFICATIONS</text>
+<line x1="145" y1="265" x2="445" y2="265" stroke="#53677b" stroke-width="3"/>
+<ellipse cx="145" cy="265" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="132" y="268" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S1</text>
+<ellipse cx="245" cy="265" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="232" y="268" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S2</text>
+<ellipse cx="345" cy="265" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="332" y="268" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S3</text>
+<ellipse cx="445" cy="265" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="432" y="268" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S4</text>
+<text x="64" y="364" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">Chaque section a au plus un enfant.</text>
+<line x1="710" y1="280" x2="820" y2="280" stroke="#53677b" stroke-width="3"/>
+<line x1="820" y1="280" x2="940" y2="220" stroke="#53677b" stroke-width="3"/>
+<line x1="820" y1="280" x2="940" y2="320" stroke="#53677b" stroke-width="3"/>
+<line x1="940" y1="220" x2="1060" y2="220" stroke="#53677b" stroke-width="3"/>
+<ellipse cx="710" cy="280" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="697" y="283" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S1</text>
+<ellipse cx="820" cy="280" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="807" y="283" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S2</text>
+<ellipse cx="940" cy="220" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="927" y="223" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S3</text>
+<ellipse cx="940" cy="320" rx="33.0" ry="21.0" fill="#7952ad" stroke="#19324a" stroke-width="2"/>
+<text x="927" y="323" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S4</text>
+<ellipse cx="1060" cy="220" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="1047" y="223" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S5</text>
+<text x="644" y="364" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#19324a">S2 porte deux sections enfants : S3 et S4.</text>
+<text x="40" y="444" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#19324a">Les liaisons indiquent les attachements ; elles ne représentent pas des articulations animées.</text>
+</svg>

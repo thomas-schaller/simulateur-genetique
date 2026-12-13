@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+<title id="title">Du génome aux caractères visibles</title>
+<desc id="desc">Exemple de lecture d&#x27;un segment génétique ; valeurs et formes illustratives.</desc>
+<rect width="1200" height="480" fill="#f4f7fb"/>
+<text x="40" y="52" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700" fill="#19324a">Du génome aux caractères visibles</text>
+<text x="40" y="89" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#53677b">Exemple de lecture d&#x27;un segment génétique ; valeurs et formes illustratives.</text>
+<rect x="40" y="130" width="300" height="270" rx="14" fill="white" stroke="#d7e1eb" stroke-width="2"/>
+<text x="60" y="166" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#18837e">INFORMATION HÉRITÉE</text>
+<text x="60" y="210" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">Section S1</text>
+<text x="60" y="246" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">Forme : ellipse</text>
+<text x="60" y="283" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">Longueur : 60 unités</text>
+<text x="60" y="319" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">Largeur : 32 unités</text>
+<text x="60" y="354" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">Couleur : turquoise</text>
+<line x1="355" y1="265" x2="415" y2="265" stroke="#53677b" stroke-width="3"/>
+<line x1="415" y1="265" x2="404.4690092573155" y2="270.75310646325045" stroke="#53677b" stroke-width="3"/>
+<line x1="415" y1="265" x2="404.4690092573155" y2="259.24689353674955" stroke="#53677b" stroke-width="3"/>
+<rect x="430" y="130" width="300" height="270" rx="14" fill="white" stroke="#d7e1eb" stroke-width="2"/>
+<text x="450" y="166" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#18837e">INTERPRÉTATION</text>
+<ellipse cx="580" cy="255" rx="75.0" ry="40.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="567" y="258" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S1</text>
+<text x="450" y="349" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#19324a">Une section est dessinée.</text>
+<line x1="745" y1="265" x2="805" y2="265" stroke="#53677b" stroke-width="3"/>
+<line x1="805" y1="265" x2="794.4690092573155" y2="270.75310646325045" stroke="#53677b" stroke-width="3"/>
+<line x1="805" y1="265" x2="794.4690092573155" y2="259.24689353674955" stroke="#53677b" stroke-width="3"/>
+<rect x="820" y="130" width="340" height="270" rx="14" fill="white" stroke="#d7e1eb" stroke-width="2"/>
+<text x="840" y="163" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#18837e">MORPHOLOGIE</text>
+<line x1="905" y1="255" x2="1049" y2="255" stroke="#53677b" stroke-width="3"/>
+<ellipse cx="905" cy="255" rx="40.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="892" y="258" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S1</text>
+<ellipse cx="977" cy="255" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="964" y="258" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S2</text>
+<ellipse cx="1049" cy="255" rx="27.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="1036" y="258" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S3</text>
+<text x="840" y="349" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#19324a">Les sections sont assemblées.</text>
+<text x="40" y="453" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">Le génome décrit le corps. La position et le déplacement restent hors du génome.</text>
+</svg>

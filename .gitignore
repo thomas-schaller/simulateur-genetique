@@ -1,0 +1,41 @@
+# Godot 4.8 : caches et fichiers regenerables.
+.godot/
+.import/
+.nomedia
+*.translation
+~*.dll
+export.cfg
+export_credentials.cfg
+
+# Conserver les sources, *.uid, *.import et export_presets.cfg (Godot 4.1+).
+# Placer les exports du jeu dans l'un de ces dossiers.
+/build/
+/dist/
+/exports/
+/android/build/
+
+# Reglages locaux, donnees de session et identifiants.
+/.agents/
+/.codex/
+/.aws/
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+
+# Outils de developpement et temporaires.
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.tmp
+*.log
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

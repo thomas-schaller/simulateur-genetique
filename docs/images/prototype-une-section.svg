@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">Prototype : une section, trois caractères</title>
+<desc id="desc">Encodage illustratif TT F RR GG BB ; croisement à un même indice, sans mutation.</desc>
+<rect width="1200" height="620" fill="#f4f7fb"/>
+<text x="40" y="52" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700" fill="#19324a">Prototype : une section, trois caractères</text>
+<text x="40" y="89" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#53677b">Encodage illustratif TT F RR GG BB ; croisement à un même indice, sans mutation.</text>
+<rect x="40" y="125" width="1120" height="420" rx="14" fill="white" stroke="#d7e1eb" stroke-width="2"/>
+<text x="300" y="158" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#53677b">Taille</text>
+<text x="416" y="157" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#53677b">Forme</text>
+<text x="520" y="157" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#53677b">R</text>
+<text x="636" y="157" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#53677b">G</text>
+<text x="752" y="157" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#53677b">B</text>
+<text x="65" y="232" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#3565bd">Parent A</text>
+<rect x="300" y="200" width="50" height="50" rx="7" fill="#3565bd" stroke="#3565bd" stroke-width="2"/>
+<text x="317" y="232" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">3</text>
+<rect x="358" y="200" width="50" height="50" rx="7" fill="#3565bd" stroke="#3565bd" stroke-width="2"/>
+<text x="375" y="232" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">C</text>
+<rect x="416" y="200" width="50" height="50" rx="7" fill="#3565bd" stroke="#3565bd" stroke-width="2"/>
+<text x="433" y="232" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">1</text>
+<rect x="474" y="200" width="50" height="50" rx="7" fill="#3565bd" stroke="#3565bd" stroke-width="2"/>
+<text x="491" y="232" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">1</text>
+<rect x="532" y="200" width="50" height="50" rx="7" fill="#3565bd" stroke="#3565bd" stroke-width="2"/>
+<text x="549" y="232" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">8</text>
+<rect x="590" y="200" width="50" height="50" rx="7" fill="#3565bd" stroke="#3565bd" stroke-width="2"/>
+<text x="607" y="232" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">8</text>
+<rect x="648" y="200" width="50" height="50" rx="7" fill="#3565bd" stroke="#3565bd" stroke-width="2"/>
+<text x="665" y="232" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">3</text>
+<rect x="706" y="200" width="50" height="50" rx="7" fill="#3565bd" stroke="#3565bd" stroke-width="2"/>
+<text x="723" y="232" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">7</text>
+<rect x="764" y="200" width="50" height="50" rx="7" fill="#3565bd" stroke="#3565bd" stroke-width="2"/>
+<text x="781" y="232" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">E</text>
+<rect x="950" y="201" width="45" height="45" rx="10" fill="#18837e" stroke="#18837e" stroke-width="2"/>
+<text x="1010" y="231" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">#18837E</text>
+<line x1="586" y1="188" x2="586" y2="262" stroke="#19324a" stroke-width="3"/>
+<text x="557" y="277" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#19324a">coupe</text>
+<text x="65" y="352" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#ae4e15">Parent B</text>
+<rect x="300" y="320" width="50" height="50" rx="7" fill="#ae4e15" stroke="#ae4e15" stroke-width="2"/>
+<text x="317" y="352" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">5</text>
+<rect x="358" y="320" width="50" height="50" rx="7" fill="#ae4e15" stroke="#ae4e15" stroke-width="2"/>
+<text x="375" y="352" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">0</text>
+<rect x="416" y="320" width="50" height="50" rx="7" fill="#ae4e15" stroke="#ae4e15" stroke-width="2"/>
+<text x="433" y="352" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">2</text>
+<rect x="474" y="320" width="50" height="50" rx="7" fill="#ae4e15" stroke="#ae4e15" stroke-width="2"/>
+<text x="491" y="352" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">E</text>
+<rect x="532" y="320" width="50" height="50" rx="7" fill="#ae4e15" stroke="#ae4e15" stroke-width="2"/>
+<text x="549" y="352" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">0</text>
+<rect x="590" y="320" width="50" height="50" rx="7" fill="#ae4e15" stroke="#ae4e15" stroke-width="2"/>
+<text x="607" y="352" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">7</text>
+<rect x="648" y="320" width="50" height="50" rx="7" fill="#ae4e15" stroke="#ae4e15" stroke-width="2"/>
+<text x="665" y="352" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">0</text>
+<rect x="706" y="320" width="50" height="50" rx="7" fill="#ae4e15" stroke="#ae4e15" stroke-width="2"/>
+<text x="723" y="352" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">4</text>
+<rect x="764" y="320" width="50" height="50" rx="7" fill="#ae4e15" stroke="#ae4e15" stroke-width="2"/>
+<text x="781" y="352" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">0</text>
+<rect x="950" y="321" width="45" height="45" rx="10" fill="#e07040" stroke="#e07040" stroke-width="2"/>
+<text x="1010" y="351" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">#E07040</text>
+<line x1="586" y1="308" x2="586" y2="382" stroke="#19324a" stroke-width="3"/>
+<text x="557" y="397" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#19324a">coupe</text>
+<text x="65" y="472" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#18837e">Descendant</text>
+<rect x="300" y="440" width="50" height="50" rx="7" fill="#3565bd" stroke="#3565bd" stroke-width="2"/>
+<text x="317" y="472" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">3</text>
+<rect x="358" y="440" width="50" height="50" rx="7" fill="#3565bd" stroke="#3565bd" stroke-width="2"/>
+<text x="375" y="472" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">C</text>
+<rect x="416" y="440" width="50" height="50" rx="7" fill="#3565bd" stroke="#3565bd" stroke-width="2"/>
+<text x="433" y="472" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">1</text>
+<rect x="474" y="440" width="50" height="50" rx="7" fill="#3565bd" stroke="#3565bd" stroke-width="2"/>
+<text x="491" y="472" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">1</text>
+<rect x="532" y="440" width="50" height="50" rx="7" fill="#3565bd" stroke="#3565bd" stroke-width="2"/>
+<text x="549" y="472" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">8</text>
+<rect x="590" y="440" width="50" height="50" rx="7" fill="#ae4e15" stroke="#ae4e15" stroke-width="2"/>
+<text x="607" y="472" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">7</text>
+<rect x="648" y="440" width="50" height="50" rx="7" fill="#ae4e15" stroke="#ae4e15" stroke-width="2"/>
+<text x="665" y="472" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">0</text>
+<rect x="706" y="440" width="50" height="50" rx="7" fill="#ae4e15" stroke="#ae4e15" stroke-width="2"/>
+<text x="723" y="472" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">4</text>
+<rect x="764" y="440" width="50" height="50" rx="7" fill="#ae4e15" stroke="#ae4e15" stroke-width="2"/>
+<text x="781" y="472" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="white">0</text>
+<rect x="950" y="441" width="45" height="45" rx="10" fill="#187040" stroke="#187040" stroke-width="2"/>
+<text x="1010" y="471" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">#187040</text>
+<text x="300" y="526" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700" fill="#19324a">Début de A + fin de B : 3C118 + 7040</text>
+<text x="40" y="585" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">Le descendant conserve la taille et la forme de A ; sa couleur RGB est recombinée.</text>
+</svg>

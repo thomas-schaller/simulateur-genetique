@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+<title id="title">Mutations : changer une valeur ou la structure</title>
+<desc id="desc">Chaque ligne part de la même créature. Les opérations sont indépendantes.</desc>
+<rect width="1200" height="790" fill="#f4f7fb"/>
+<text x="40" y="51" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700" fill="#19324a">Mutations : changer une valeur ou la structure</text>
+<text x="40" y="89" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#53677b">Chaque ligne part de la même créature. Les opérations sont indépendantes.</text>
+<text x="385" y="138" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#53677b">AVANT</text>
+<text x="835" y="141" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#53677b">APRÈS</text>
+<rect x="40" y="170" width="1120" height="120" rx="14" fill="white" stroke="#d7e1eb" stroke-width="2"/>
+<text x="60" y="220" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#19324a">Valeur</text>
+<text x="60" y="250" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#53677b">S2 s&#x27;allonge</text>
+<line x1="350" y1="225" x2="506" y2="225" stroke="#53677b" stroke-width="3"/>
+<ellipse cx="350" cy="225" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="337" y="228" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S1</text>
+<ellipse cx="428" cy="225" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="415" y="228" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S2</text>
+<ellipse cx="506" cy="225" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="493" y="228" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S3</text>
+<line x1="575" y1="225" x2="700" y2="225" stroke="#53677b" stroke-width="3"/>
+<line x1="700" y1="225" x2="689.4690092573155" y2="230.75310646325045" stroke="#53677b" stroke-width="3"/>
+<line x1="700" y1="225" x2="689.4690092573155" y2="219.24689353674955" stroke="#53677b" stroke-width="3"/>
+<line x1="790" y1="225" x2="970" y2="225" stroke="#53677b" stroke-width="3"/>
+<ellipse cx="790" cy="225" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="777" y="228" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S1</text>
+<ellipse cx="880" cy="225" rx="50.0" ry="21.0" fill="#ae4e15" stroke="#19324a" stroke-width="2"/>
+<text x="867" y="228" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S2</text>
+<ellipse cx="970" cy="225" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="957" y="228" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S3</text>
+<rect x="40" y="310" width="1120" height="120" rx="14" fill="white" stroke="#d7e1eb" stroke-width="2"/>
+<text x="60" y="360" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#19324a">Ajout</text>
+<text x="60" y="390" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#53677b">Nouvelle branche S4</text>
+<line x1="350" y1="365" x2="506" y2="365" stroke="#53677b" stroke-width="3"/>
+<ellipse cx="350" cy="365" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="337" y="368" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S1</text>
+<ellipse cx="428" cy="365" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="415" y="368" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S2</text>
+<ellipse cx="506" cy="365" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="493" y="368" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S3</text>
+<line x1="575" y1="365" x2="700" y2="365" stroke="#53677b" stroke-width="3"/>
+<line x1="700" y1="365" x2="689.4690092573155" y2="370.75310646325045" stroke="#53677b" stroke-width="3"/>
+<line x1="700" y1="365" x2="689.4690092573155" y2="359.24689353674955" stroke="#53677b" stroke-width="3"/>
+<line x1="868" y1="377" x2="945" y2="333" stroke="#53677b" stroke-width="3"/>
+<line x1="790" y1="377" x2="946" y2="377" stroke="#53677b" stroke-width="3"/>
+<ellipse cx="790" cy="377" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="777" y="380" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S1</text>
+<ellipse cx="868" cy="377" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="855" y="380" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S2</text>
+<ellipse cx="946" cy="377" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="933" y="380" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S3</text>
+<ellipse cx="945" cy="333" rx="33.0" ry="21.0" fill="#ae4e15" stroke="#19324a" stroke-width="2"/>
+<text x="932" y="336" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S4</text>
+<rect x="40" y="450" width="1120" height="120" rx="14" fill="white" stroke="#d7e1eb" stroke-width="2"/>
+<text x="60" y="500" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#19324a">Suppression</text>
+<text x="60" y="530" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#53677b">Retrait de S3</text>
+<line x1="350" y1="505" x2="506" y2="505" stroke="#53677b" stroke-width="3"/>
+<ellipse cx="350" cy="505" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="337" y="508" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S1</text>
+<ellipse cx="428" cy="505" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="415" y="508" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S2</text>
+<ellipse cx="506" cy="505" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="493" y="508" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S3</text>
+<line x1="575" y1="505" x2="700" y2="505" stroke="#53677b" stroke-width="3"/>
+<line x1="700" y1="505" x2="689.4690092573155" y2="510.75310646325045" stroke="#53677b" stroke-width="3"/>
+<line x1="700" y1="505" x2="689.4690092573155" y2="499.24689353674955" stroke="#53677b" stroke-width="3"/>
+<line x1="790" y1="505" x2="868" y2="505" stroke="#53677b" stroke-width="3"/>
+<ellipse cx="790" cy="505" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="777" y="508" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S1</text>
+<ellipse cx="868" cy="505" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="855" y="508" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S2</text>
+<rect x="40" y="590" width="1120" height="120" rx="14" fill="white" stroke="#d7e1eb" stroke-width="2"/>
+<text x="60" y="640" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#19324a">Duplication</text>
+<text x="60" y="670" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#53677b">Copie terminale S3&#x27;</text>
+<line x1="350" y1="645" x2="506" y2="645" stroke="#53677b" stroke-width="3"/>
+<ellipse cx="350" cy="645" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="337" y="648" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S1</text>
+<ellipse cx="428" cy="645" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="415" y="648" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S2</text>
+<ellipse cx="506" cy="645" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="493" y="648" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S3</text>
+<line x1="575" y1="645" x2="700" y2="645" stroke="#53677b" stroke-width="3"/>
+<line x1="700" y1="645" x2="689.4690092573155" y2="650.7531064632504" stroke="#53677b" stroke-width="3"/>
+<line x1="700" y1="645" x2="689.4690092573155" y2="639.2468935367496" stroke="#53677b" stroke-width="3"/>
+<line x1="790" y1="645" x2="1024" y2="645" stroke="#53677b" stroke-width="3"/>
+<ellipse cx="790" cy="645" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="777" y="648" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S1</text>
+<ellipse cx="868" cy="645" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="855" y="648" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S2</text>
+<ellipse cx="946" cy="645" rx="33.0" ry="21.0" fill="#18837e" stroke="#19324a" stroke-width="2"/>
+<text x="933" y="648" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S3</text>
+<ellipse cx="1024" cy="645" rx="33.0" ry="21.0" fill="#ae4e15" stroke="#19324a" stroke-width="2"/>
+<text x="1011" y="648" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="white">S3&#x27;</text>
+<text x="40" y="759" font-family="DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#19324a">Orange : valeur modifiée ou section ajoutée. Les parents ne sont pas modifiés.</text>
+</svg>
